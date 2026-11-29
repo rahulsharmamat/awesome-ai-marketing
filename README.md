@@ -56,6 +56,7 @@ Curated by [Rahul Sharma](https://github.com/RjRahulSharma01), founder of [Insta
 - [CapCut](https://www.capcut.com) - Fast short-form editing with auto-captions.
 - [Opus Clip](https://www.opus.pro) - Cuts long videos into shorts. A good first draft, never the final cut.
 - [Runway](https://runwayml.com) - Generative video for effects and b-roll.
+- [RemakeThat](https://remakethat.com) - Remakes a linked winning TikTok or Facebook video into an original faceless clip with a fresh script and AI creator.
 
 ## SEO and AI search
 
