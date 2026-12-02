@@ -39,7 +39,7 @@ CHART_FILE = ROOT / "chart.svg"
 WINDOW_DAYS = 28
 USER_AGENT = (
     "awesome-ai-marketing-momentum/1.0 "
-    "(https://github.com/RjRahulSharma01/awesome-ai-marketing)"
+    "(https://github.com/rahulsharmamat/awesome-ai-marketing)"
 )
 # Damping constants: added to both windows before comparing them.
 DAMPING = {"wiki": 500, "hn": 25}
