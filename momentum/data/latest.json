@@ -1,21 +1,21 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-07",
   "tools": [
     {
       "name": "Mailchimp",
       "section": "Email and audience",
       "changes": {
-        "wiki": 122.42202865973586,
-        "hn": 121.42857142857144
+        "wiki": 125.53077129803816,
+        "hn": 139.28571428571428
       },
-      "momentum": 121.92530004415366,
+      "momentum": 132.4082427918762,
       "stars_gained": null,
       "wiki": [
-        7416,
-        3059
+        7892,
+        3221
       ],
       "hn": [
-        37,
+        42,
         3
       ],
       "stars": null
@@ -24,200 +24,18 @@
       "name": "Perplexity",
       "section": "AI assistants",
       "changes": {
-        "wiki": -9.851506014330646,
-        "hn": 208.04597701149424
+        "wiki": -9.543844478073604,
+        "hn": 133.6283185840708
       },
-      "momentum": 99.0972354985818,
+      "momentum": 62.042237052998594,
       "stars_gained": null,
       "wiki": [
-        55109,
-        61186
+        53894,
+        59633
       ],
       "hn": [
-        243,
-        62
-      ],
-      "stars": null
-    },
-    {
-      "name": "Figma",
-      "section": "Images and design",
-      "changes": {
-        "wiki": -16.581709145427283,
-        "hn": 135.80246913580245
-      },
-      "momentum": 59.610379995187586,
-      "stars_gained": null,
-      "wiki": [
-        16192,
-        19510
-      ],
-      "hn": [
-        166,
-        56
-      ],
-      "stars": null
-    },
-    {
-      "name": "PostHog",
-      "section": "Analytics and measurement",
-      "changes": {
-        "hn": 36.170212765957444
-      },
-      "momentum": 36.170212765957444,
-      "stars_gained": null,
-      "wiki": null,
-      "hn": [
-        39,
-        22
-      ],
-      "stars": 41256
-    },
-    {
-      "name": "Notion",
-      "section": "Content and copy",
-      "changes": {
-        "wiki": -17.395759438795622,
-        "hn": 70.23809523809523
-      },
-      "momentum": 26.421167899649802,
-      "stars_gained": null,
-      "wiki": [
-        9980,
-        12187
-      ],
-      "hn": [
-        118,
-        59
-      ],
-      "stars": null
-    },
-    {
-      "name": "Astro",
-      "section": "Open-source to self-host",
-      "changes": {
-        "hn": 17.24137931034482
-      },
-      "momentum": 17.24137931034482,
-      "stars_gained": null,
-      "wiki": null,
-      "hn": [
-        9,
-        4
-      ],
-      "stars": 64347
-    },
-    {
-      "name": "n8n",
-      "section": "Automation and workflows",
-      "changes": {
-        "wiki": -0.9194053208137709,
-        "hn": 33.33333333333333
-      },
-      "momentum": 16.206964006259778,
-      "stars_gained": null,
-      "wiki": [
-        9630,
-        9724
-      ],
-      "hn": [
-        43,
-        26
-      ],
-      "stars": 212572
-    },
-    {
-      "name": "CapCut",
-      "section": "Video and audio",
-      "changes": {
-        "wiki": 34.280780360309905,
-        "hn": -3.703703703703709
-      },
-      "momentum": 15.288538328303098,
-      "stars_gained": null,
-      "wiki": [
-        28271,
-        20926
-      ],
-      "hn": [
-        1,
-        2
-      ],
-      "stars": null
-    },
-    {
-      "name": "Claude",
-      "section": "AI assistants",
-      "changes": {
-        "wiki": 6.32484051635438,
-        "hn": 20.899430155552135
-      },
-      "momentum": 13.612135335953258,
-      "stars_gained": null,
-      "wiki": [
-        190671,
-        179299
-      ],
-      "hn": [
-        7825,
-        6468
-      ],
-      "stars": null
-    },
-    {
-      "name": "Model Context Protocol",
-      "section": "Automation and workflows",
-      "changes": {
-        "wiki": -3.573206482659441,
-        "hn": 30.000000000000004
-      },
-      "momentum": 13.213396758670282,
-      "stars_gained": null,
-      "wiki": [
-        34366,
-        35658
-      ],
-      "hn": [
-        14,
-        5
-      ],
-      "stars": 92372
-    },
-    {
-      "name": "Canva",
-      "section": "Images and design",
-      "changes": {
-        "wiki": -9.5703125,
-        "hn": 27.868852459016402
-      },
-      "momentum": 9.149269979508201,
-      "stars_gained": null,
-      "wiki": [
-        80525,
-        89100
-      ],
-      "hn": [
-        53,
-        36
-      ],
-      "stars": null
-    },
-    {
-      "name": "Zapier",
-      "section": "Automation and workflows",
-      "changes": {
-        "wiki": -13.781749764816553,
-        "hn": 30.000000000000004
-      },
-      "momentum": 8.109125117591725,
-      "stars_gained": null,
-      "wiki": [
-        3166,
-        3752
-      ],
-      "hn": [
-        14,
-        5
+        239,
+        88
       ],
       "stars": null
     },
@@ -225,14 +43,90 @@
       "name": "Ahrefs",
       "section": "SEO and AI search",
       "changes": {
-        "hn": 7.407407407407418
+        "hn": 30.76923076923077
       },
-      "momentum": 7.407407407407418,
+      "momentum": 30.76923076923077,
       "stars_gained": null,
       "wiki": null,
       "hn": [
-        4,
-        2
+        9,
+        1
+      ],
+      "stars": null
+    },
+    {
+      "name": "Notion",
+      "section": "Content and copy",
+      "changes": {
+        "wiki": -20.298650483111082,
+        "hn": 69.56521739130434
+      },
+      "momentum": 24.63328345409663,
+      "stars_gained": null,
+      "wiki": [
+        9481,
+        12023
+      ],
+      "hn": [
+        131,
+        67
+      ],
+      "stars": null
+    },
+    {
+      "name": "n8n",
+      "section": "Automation and workflows",
+      "changes": {
+        "wiki": -0.6067129856150322,
+        "hn": 48.33333333333334
+      },
+      "momentum": 23.863310173859155,
+      "stars_gained": null,
+      "wiki": [
+        9657,
+        9719
+      ],
+      "hn": [
+        64,
+        35
+      ],
+      "stars": 213371
+    },
+    {
+      "name": "CapCut",
+      "section": "Video and audio",
+      "changes": {
+        "wiki": 37.18835950669861,
+        "hn": 0.0
+      },
+      "momentum": 18.594179753349305,
+      "stars_gained": null,
+      "wiki": [
+        30425,
+        22042
+      ],
+      "hn": [
+        1,
+        1
+      ],
+      "stars": null
+    },
+    {
+      "name": "Claude",
+      "section": "AI assistants",
+      "changes": {
+        "wiki": 3.573193262868446,
+        "hn": 6.956037840845863
+      },
+      "momentum": 5.264615551857155,
+      "stars_gained": null,
+      "wiki": [
+        192345,
+        185692
+      ],
+      "hn": [
+        7663,
+        7163
       ],
       "stars": null
     },
@@ -240,90 +134,14 @@
       "name": "Semrush",
       "section": "SEO and AI search",
       "changes": {
-        "wiki": -8.998005982053837,
-        "hn": 19.999999999999996
-      },
-      "momentum": 5.50099700897308,
-      "stars_gained": null,
-      "wiki": [
-        3151,
-        3512
-      ],
-      "hn": [
-        5,
-        0
-      ],
-      "stars": null
-    },
-    {
-      "name": "Gemini",
-      "section": "AI assistants",
-      "changes": {
-        "wiki": -26.884340284897533,
-        "hn": 37.188019966722116
-      },
-      "momentum": 5.151839840912292,
-      "stars_gained": null,
-      "wiki": [
-        60118,
-        82407
-      ],
-      "hn": [
-        1624,
-        1177
-      ],
-      "stars": null
-    },
-    {
-      "name": "Grammarly",
-      "section": "Content and copy",
-      "changes": {
-        "wiki": -4.105489572617604,
-        "hn": 13.888888888888884
-      },
-      "momentum": 4.891699658135639,
-      "stars_gained": null,
-      "wiki": [
-        9754,
-        10193
-      ],
-      "hn": [
-        16,
-        11
-      ],
-      "stars": null
-    },
-    {
-      "name": "Vercel",
-      "section": "Building your own tools",
-      "changes": {
-        "wiki": -7.3883515126569215,
-        "hn": 16.319444444444443
-      },
-      "momentum": 4.465546465893761,
-      "stars_gained": null,
-      "wiki": [
-        13000,
-        14077
-      ],
-      "hn": [
-        310,
-        263
-      ],
-      "stars": null
-    },
-    {
-      "name": "Adobe Firefly",
-      "section": "Images and design",
-      "changes": {
-        "wiki": -3.670411985018729,
+        "wiki": -2.9708085765951964,
         "hn": 11.538461538461542
       },
-      "momentum": 3.9340247767214063,
+      "momentum": 4.283826480933173,
       "stars_gained": null,
       "wiki": [
-        2072,
-        2170
+        3256,
+        3371
       ],
       "hn": [
         4,
@@ -344,7 +162,22 @@
         0,
         0
       ],
-      "stars": 24521
+      "stars": 24603
+    },
+    {
+      "name": "Astro",
+      "section": "Open-source to self-host",
+      "changes": {
+        "hn": 0.0
+      },
+      "momentum": 0.0,
+      "stars_gained": null,
+      "wiki": null,
+      "hn": [
+        7,
+        7
+      ],
+      "stars": 64587
     },
     {
       "name": "Evidence",
@@ -359,39 +192,100 @@
         0,
         0
       ],
-      "stars": 7155
+      "stars": 7176
     },
     {
-      "name": "GrowthBook",
+      "name": "Ghost",
       "section": "Open-source to self-host",
       "changes": {
+        "wiki": -1.9365250134480871,
         "hn": 0.0
       },
-      "momentum": 0.0,
+      "momentum": -0.9682625067240436,
       "stars_gained": null,
-      "wiki": null,
+      "wiki": [
+        1323,
+        1359
+      ],
       "hn": [
         1,
         1
       ],
-      "stars": 8671
+      "stars": 55990
     },
     {
-      "name": "ElevenLabs",
-      "section": "Video and audio",
+      "name": "Grammarly",
+      "section": "Content and copy",
       "changes": {
-        "wiki": -1.0574067425997868,
-        "hn": -1.5873015873015928
+        "wiki": 22.554988216810678,
+        "hn": -26.086956521739136
       },
-      "momentum": -1.3223541649506898,
+      "momentum": -1.7659841524642292,
       "stars_gained": null,
       "wiki": [
-        29817,
-        30141
+        11981,
+        9684
       ],
       "hn": [
-        37,
-        38
+        9,
+        21
+      ],
+      "stars": null
+    },
+    {
+      "name": "Adobe Firefly",
+      "section": "Images and design",
+      "changes": {
+        "wiki": -4.7906450396077,
+        "hn": 0.0
+      },
+      "momentum": -2.39532251980385,
+      "stars_gained": null,
+      "wiki": [
+        2024,
+        2151
+      ],
+      "hn": [
+        2,
+        2
+      ],
+      "stars": null
+    },
+    {
+      "name": "Zapier",
+      "section": "Automation and workflows",
+      "changes": {
+        "wiki": -9.421527947278497,
+        "hn": 2.857142857142847
+      },
+      "momentum": -3.282192545067825,
+      "stars_gained": null,
+      "wiki": [
+        3211,
+        3597
+      ],
+      "hn": [
+        11,
+        10
+      ],
+      "stars": null
+    },
+    {
+      "name": "Vercel",
+      "section": "Building your own tools",
+      "changes": {
+        "wiki": -5.965601300108347,
+        "hn": -0.6097560975609762
+      },
+      "momentum": -3.287678698834662,
+      "stars_gained": null,
+      "wiki": [
+        13387,
+        14268
+      ],
+      "hn": [
+        301,
+        303
       ],
       "stars": null
     },
@@ -399,73 +293,88 @@
       "name": "HeyGen",
       "section": "Video and audio",
       "changes": {
-        "wiki": -11.232876712328766,
-        "hn": 7.692307692307687
+        "wiki": -6.913756236635782,
+        "hn": 0.0
       },
-      "momentum": -1.7702845100105393,
+      "momentum": -3.456878118317891,
       "stars_gained": null,
       "wiki": [
-        2092,
-        2420
+        2112,
+        2306
       ],
       "hn": [
-        3,
-        1
+        2,
+        2
       ],
       "stars": null
     },
     {
-      "name": "Descript",
-      "section": "Content and copy",
+      "name": "GrowthBook",
+      "section": "Open-source to self-host",
       "changes": {
-        "hn": -3.4482758620689613
+        "hn": -3.8461538461538436
       },
-      "momentum": -3.4482758620689613,
+      "momentum": -3.8461538461538436,
       "stars_gained": null,
       "wiki": null,
       "hn": [
-        3,
-        4
+        0,
+        1
       ],
-      "stars": null
+      "stars": 8697
     },
     {
-      "name": "Midjourney",
-      "section": "Images and design",
-      "changes": {
-        "wiki": -10.613450573607198,
-        "hn": 2.3809523809523725
-      },
-      "momentum": -4.1162490963274125,
-      "stars_gained": null,
-      "wiki": [
-        12512,
-        14057
-      ],
-      "hn": [
-        18,
-        17
-      ],
-      "stars": null
-    },
-    {
-      "name": "Runway",
+      "name": "ElevenLabs",
       "section": "Video and audio",
       "changes": {
-        "wiki": -18.102574498276912,
-        "hn": 4.0000000000000036
+        "wiki": 10.676639415550525,
+        "hn": -18.571428571428573
       },
-      "momentum": -7.051287249138454,
+      "momentum": -3.947394577939024,
       "stars_gained": null,
       "wiki": [
-        3540,
-        4433
+        31314,
+        28245
       ],
       "hn": [
-        1,
-        0
+        32,
+        45
       ],
       "stars": null
+    },
+    {
+      "name": "Gemini",
+      "section": "AI assistants",
+      "changes": {
+        "wiki": -35.426818681636675,
+        "hn": 22.92432035268186
+      },
+      "momentum": -6.251249164477407,
+      "stars_gained": null,
+      "wiki": [
+        55288,
+        85895
+      ],
+      "hn": [
+        1648,
+        1336
+      ],
+      "stars": null
+    },
+    {
+      "name": "Streamlit",
+      "section": "Building your own tools",
+      "changes": {
+        "hn": -6.451612903225811
+      },
+      "momentum": -6.451612903225811,
+      "stars_gained": null,
+      "wiki": null,
+      "hn": [
+        4,
+        6
+      ],
+      "stars": 46669
     },
     {
       "name": "Umami",
@@ -480,30 +389,106 @@
         1,
         3
       ],
-      "stars": 40490
+      "stars": 40644
     },
     {
-      "name": "Ghost",
-      "section": "Open-source to self-host",
+      "name": "Model Context Protocol",
+      "section": "Automation and workflows",
       "changes": {
-        "wiki": -1.442841287458374,
-        "hn": -13.793103448275868
+        "wiki": -2.7686479861846136,
+        "hn": -13.157894736842103
       },
-      "momentum": -7.617972367867122,
+      "momentum": -7.963271361513359,
       "stars_gained": null,
       "wiki": [
-        1276,
-        1302
+        34408,
+        35402
       ],
       "hn": [
-        0,
-        4
+        8,
+        13
       ],
-      "stars": 55960
+      "stars": 92619
     },
     {
-      "name": "Streamlit",
-      "section": "Building your own tools",
+      "name": "Runway",
+      "section": "Video and audio",
+      "changes": {
+        "wiki": -17.11748915961181,
+        "hn": 0.0
+      },
+      "momentum": -8.558744579805905,
+      "stars_gained": null,
+      "wiki": [
+        3514,
+        4343
+      ],
+      "hn": [
+        1,
+        1
+      ],
+      "stars": null
+    },
+    {
+      "name": "Google Analytics",
+      "section": "Analytics and measurement",
+      "changes": {
+        "wiki": -37.59463551806187,
+        "hn": 19.999999999999996
+      },
+      "momentum": -8.797317759030937,
+      "stars_gained": null,
+      "wiki": [
+        2385,
+        4123
+      ],
+      "hn": [
+        17,
+        10
+      ],
+      "stars": null
+    },
+    {
+      "name": "Midjourney",
+      "section": "Images and design",
+      "changes": {
+        "wiki": -9.931024774774777,
+        "hn": -11.111111111111116
+      },
+      "momentum": -10.521067942942945,
+      "stars_gained": null,
+      "wiki": [
+        12297,
+        13708
+      ],
+      "hn": [
+        15,
+        20
+      ],
+      "stars": null
+    },
+    {
+      "name": "Figma",
+      "section": "Images and design",
+      "changes": {
+        "wiki": -21.312791689667286,
+        "hn": -4.430379746835444
+      },
+      "momentum": -12.871585718251366,
+      "stars_gained": null,
+      "wiki": [
+        15180,
+        19427
+      ],
+      "hn": [
+        126,
+        133
+      ],
+      "stars": null
+    },
+    {
+      "name": "Descript",
+      "section": "Content and copy",
       "changes": {
         "hn": -12.903225806451612
       },
@@ -514,43 +499,24 @@
         2,
         6
       ],
-      "stars": 46566
+      "stars": null
     },
     {
       "name": "NotebookLM",
       "section": "AI assistants",
       "changes": {
-        "wiki": -30.12163892445583,
-        "hn": 0.0
+        "wiki": -43.77073208362262,
+        "hn": -3.0303030303030276
       },
-      "momentum": -15.060819462227915,
+      "momentum": -23.400517556962825,
       "stars_gained": null,
       "wiki": [
-        8232,
-        11996
+        6789,
+        12463
       ],
       "hn": [
         7,
-        7
-      ],
-      "stars": null
-    },
-    {
-      "name": "Google Analytics",
-      "section": "Analytics and measurement",
-      "changes": {
-        "wiki": -29.986962190352017,
-        "hn": -11.627906976744185
-      },
-      "momentum": -20.8074345835481,
-      "stars_gained": null,
-      "wiki": [
-        2722,
-        4102
-      ],
-      "hn": [
-        13,
-        18
+        8
       ],
       "stars": null
     },
@@ -558,18 +524,52 @@
       "name": "ChatGPT",
       "section": "AI assistants",
       "changes": {
-        "wiki": -39.18253507866556,
-        "hn": -5.448275862068963
+        "wiki": -52.47582426462666,
+        "hn": -3.576437587657788
       },
-      "momentum": -22.31540547036726,
+      "momentum": -28.026130926142223,
       "stars_gained": null,
       "wiki": [
-        1495592,
-        2459471
+        1269787,
+        2672428
       ],
       "hn": [
-        1346,
-        1425
+        1350,
+        1401
+      ],
+      "stars": null
+    },
+    {
+      "name": "PostHog",
+      "section": "Analytics and measurement",
+      "changes": {
+        "hn": -33.84615384615385
+      },
+      "momentum": -33.84615384615385,
+      "stars_gained": null,
+      "wiki": null,
+      "hn": [
+        18,
+        40
+      ],
+      "stars": 41409
+    },
+    {
+      "name": "Canva",
+      "section": "Images and design",
+      "changes": {
+        "wiki": -51.54491669738944,
+        "hn": -47.12643678160919
+      },
+      "momentum": -49.33567673949932,
+      "stars_gained": null,
+      "wiki": [
+        54701,
+        113422
+      ],
+      "hn": [
+        21,
+        62
       ],
       "stars": null
     }
