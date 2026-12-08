@@ -81,7 +81,7 @@ Curated by [Rahul Sharma](https://github.com/rahulsharmamat), founder of [Instan
 
 You don't need an engineering degree to build marketing tools any more. You need a clear problem and an AI pair-programmer.
 
-- [Claude Code](https://claude.com/claude-code) - Describe what you want and build it with an AI that reads and writes the code with you. How most of my repos were made.
+- [Claude Code](https://claude.com/product/claude-code) - Describe what you want and build it with an AI that reads and writes the code with you. How most of my repos were made.
 - [Vercel](https://vercel.com) - Put a website or small app live in minutes, with preview links for every change.
 - [GitHub](https://github.com) - Where your work lives, gets versioned, and becomes your portfolio.
 - [Streamlit](https://streamlit.io) - Turn a Python script into a shareable data app.
@@ -95,14 +95,14 @@ You don't need an engineering degree to build marketing tools any more. You need
 
 ## Reading and learning
 
-- [Anthropic prompt engineering guide](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview) - The clearest guide to writing prompts that work.
+- [Anthropic prompt engineering guide](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) - The clearest guide to writing prompts that work.
 - [Google Search Central](https://developers.google.com/search/docs) - What Google actually says about SEO, from the source.
 - [n8n workflow templates](https://n8n.io/workflows/) - Thousands of ready workflows to learn from and adapt.
 - [Think with Google](https://www.thinkwithgoogle.com) - Consumer research and marketing data, useful for decks.
 
 ## Contributing
 
-Suggestions welcome. Read the [contribution guide](CONTRIBUTING.md) first. The bar is simple: you've used it, and you can say in one line why a marketer should care.
+Suggestions welcome. Read the [contribution guide](CONTRIBUTING.md) first. Every link is checked weekly by a [GitHub Action](.github/workflows/links.yml), so dead entries get caught and fixed. The bar is simple: you've used it, and you can say in one line why a marketer should care.
 
 ## Licence
 

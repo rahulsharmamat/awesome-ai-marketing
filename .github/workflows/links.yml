@@ -1,0 +1,28 @@
+name: Link check
+
+on:
+  schedule:
+    - cron: "30 3 * * 4"   # every Thursday, 03:30 UTC (09:00 IST)
+  pull_request:
+    paths: ["README.md", "CONTRIBUTING.md", "scripts/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Unit tests for the checker
+        run: python -m unittest discover -s scripts -p "test_*.py" -v
+
+      - name: Check every link in the list
+        run: python scripts/check_links.py README.md CONTRIBUTING.md momentum/README.md
