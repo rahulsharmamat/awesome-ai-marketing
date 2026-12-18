@@ -80,6 +80,7 @@ Curated by [Rahul Sharma](https://github.com/rahulsharmamat), founder of [Instan
 - [Beehiiv](https://www.beehiiv.com) - Newsletter platform built for growth, with a referral programme built in.
 - [Mailchimp](https://mailchimp.com) - Familiar and fine for small lists.
 - [Listmonk](https://listmonk.app) - Open-source, self-hosted newsletters with no per-subscriber fees.
+- [FirstSales](https://firstsales.io) - Cold email with AI-drafted messages you review before sending, plus unlimited mailboxes and warm-up.
 
 ## Building your own tools
 
