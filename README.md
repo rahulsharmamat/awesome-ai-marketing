@@ -27,6 +27,7 @@ Curated by [Rahul Sharma](https://github.com/rahulsharmamat), founder of [Instan
 - [Gemini](https://gemini.google.com) - Strongest when your work already lives in Google Workspace.
 - [Perplexity](https://www.perplexity.ai) - Research with sources attached. Good first stop before writing anything factual.
 - [NotebookLM](https://notebooklm.google.com) - Drop in your research and ask questions of it. Great for turning reports into briefs.
+- [ReMynd](https://github.com/move37-com/remynd-mcp) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Automation and workflows
 
