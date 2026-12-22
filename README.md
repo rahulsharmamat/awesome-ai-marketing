@@ -74,6 +74,7 @@ Curated by [Rahul Sharma](https://github.com/rahulsharmamat), founder of [Instan
 - [Looker Studio](https://lookerstudio.google.com) - Free dashboards on top of Google data.
 - [PostHog](https://posthog.com) - Product analytics, session replay and A/B tests in one, open source.
 - [Umami](https://umami.is) - Simple, privacy-friendly web analytics you can self-host.
+- [SpokesX Short-Form Video Ad ROAS Calculator](https://www.spokesx.com/tools/short-form-video-ad-roas-calculator) - Free browser-only break-even CPA, creative-adjusted net ROAS, and creative-fatigue refresh calculator with local CSV and JSON UTM export.
 
 ## Email and audience
 
