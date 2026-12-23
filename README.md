@@ -34,6 +34,7 @@ Curated by [Rahul Sharma](https://github.com/rahulsharmamat), founder of [Instan
 - [Zapier](https://zapier.com) - Easiest place to start. Gets expensive at volume.
 - [Make](https://www.make.com) - Visual and affordable for multi-step scenarios.
 - [Model Context Protocol](https://modelcontextprotocol.io) - The open standard that lets AI assistants use your tools and data. Learn the idea even if you never write a server.
+- [Autotouch AI](https://www.autotouch.ai) - AI-first B2B outbound and sales engagement platform combining Research Tables, 5-provider verified email/mobile waterfall enrichment, multichannel email/LinkedIn/dialer sequences, 2-way Attio/HubSpot sync, and an official Connected Apps MCP server.
 
 ## Content and copy
 
