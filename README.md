@@ -67,6 +67,7 @@ Curated by [Rahul Sharma](https://github.com/rahulsharmamat), founder of [Instan
 - [Anthropic crawler docs](https://support.claude.com/en/articles/8896518) - The same split for Claude: ClaudeBot trains, Claude-SearchBot indexes for search, Claude-User fetches when someone asks.
 - [llms.txt](https://llmstxt.org) - A proposed Markdown file that points AI tools to your most useful pages. Cheap to add, not yet a ranking factor anywhere.
 - [ai-search-visibility](https://github.com/rahulsharmamat/ai-search-visibility) - My own open-source CLI: checks 21 AI crawlers against your robots.txt and tracks how often AI answers mention you vs competitors.
+- [Am I the Answer](https://amitheanswer.com) - AI visibility audit that checks whether ChatGPT, Perplexity, Google AI Overviews and Claude name a local business for the questions its customers ask, and shows which competitors are recommended instead.
 
 ## Analytics and measurement
 
