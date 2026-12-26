@@ -34,6 +34,7 @@ Curated by [Rahul Sharma](https://github.com/rahulsharmamat), founder of [Instan
 - [Zapier](https://zapier.com) - Easiest place to start. Gets expensive at volume.
 - [Make](https://www.make.com) - Visual and affordable for multi-step scenarios.
 - [Model Context Protocol](https://modelcontextprotocol.io) - The open standard that lets AI assistants use your tools and data. Learn the idea even if you never write a server.
+- [Lead Scorer](https://lead-scorer.com) - Use the same AI workspace to monitor your market, schedule approved LinkedIn content, and keep track of sales opportunities.
 
 ## Content and copy
 
