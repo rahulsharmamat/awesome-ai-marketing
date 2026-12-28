@@ -80,6 +80,7 @@ Curated by [Rahul Sharma](https://github.com/rahulsharmamat), founder of [Instan
 - [Beehiiv](https://www.beehiiv.com) - Newsletter platform built for growth, with a referral programme built in.
 - [Mailchimp](https://mailchimp.com) - Familiar and fine for small lists.
 - [Listmonk](https://listmonk.app) - Open-source, self-hosted newsletters with no per-subscriber fees.
+- [LinkedCamp](https://www.linkedcamp.com) - LinkedIn and email outreach for lead generation agencies, with campaign sequences, a unified inbox and a remote MCP server for running it from an AI assistant.
 
 ## Building your own tools
 
