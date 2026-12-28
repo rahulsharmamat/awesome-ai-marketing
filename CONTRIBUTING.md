@@ -17,8 +17,11 @@ Thanks for helping make this list better.
 
 Or just [open an issue](../../issues/new) with the link and your one-line verdict.
 
+## If you built it or work for the company
+
+You can suggest it, but please [open an issue](../../issues/new) instead of a pull request, and say how you're connected. It goes in only after I've tried it myself, with a verdict in my own words. Most suggestions won't make it, because this list stays short on purpose.
+
 ## What doesn't get in
 
 - Affiliate or referral links.
-- Tools you built yourself, unless you say so in the pull request.
 - Anything that encourages fake reviews, fake followers or misleading AI content.
